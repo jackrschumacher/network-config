@@ -21,13 +21,15 @@ Network devices, docker containers, and configurations
 ## Pi-Hole Resources
 
 ### Lists used
-|List used|Publisher|Link|PiHole-Local|
-|:--------:|:--------:|:-----:|:-----:|
-|Default|Default|[Link](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts)|&#x2611;|
-|Big OSID|OSID|[Link](https://big.oisd.nl)|&#x2611;|
-|Small OSID|OSID|[Link](https://small.oisd.nl)|&#9746;|
-|Allowlist|jackrschumacher & [anudeepND](https://raw.githubusercontent.com/anudeepND/whitelist/refs/heads/master/domains/whitelist.txt)|[Link](https://raw.githubusercontent.com/jackrschumacher/network-config/refs/heads/main/Pi-hole/whitelist/whitelist.txt)|&#x2611;|
-|Light|jackr|[Link](https://raw.githubusercontent.com/jackrschumacher/network-config/refs/heads/main/Pi-hole/blocklist/light.txt)|&#x2611;|
+|List used|Publisher|List Link|
+|:--------:|:--------:|:-----:|
+|Default (StevenBlack/hosts)|[Steven Black](https://github.com/StevenBlack/hosts)|[Link](https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts)|
+|Big OSID|[OISD](https://oisd.nl)|[Link](https://big.oisd.nl)|
+|Small OSID|[OISD](https://oisd.nl)|[Link](https://small.oisd.nl)|
+|Multi Pro|[hagezi](https://github.com/hagezi/dns-blocklists#tif)|[Link](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt)|
+|Threat Intelligence Feeds (TIF)|[hagezi](https://github.com/hagezi/dns-blocklists#tif)|[Link](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt)|
+|Allowlist|[jackrschumacher](https://github.com/jackrschumacher/network-config) & [anudeepND](https://raw.githubusercontent.com/anudeepND/whitelist/refs/heads/master/domains/whitelist.txt)|[Link](https://raw.githubusercontent.com/jackrschumacher/network-config/refs/heads/main/Pi-hole/whitelist/whitelist.txt)|
+|Light|[jackrschumacher](https://github.com/jackrschumacher/network-config)|[Link](https://raw.githubusercontent.com/jackrschumacher/network-config/refs/heads/main/Pi-hole/blocklist/light.txt)|
 
 ### Remove database, recreate container
 
