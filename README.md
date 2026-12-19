@@ -45,9 +45,18 @@ sudo docker compose up -d
 sudo docker exec pihole pihole -g
 ```
 
-### Speedtest Tracker
+### Turn off Tailscale SNAT
 
-#### Generate openSSL `APP_KEY`
+```bash
+sudo tailscale set --snat-subnet-routes=false
+tailscale debug prefs | grep -i nosnat # Check status of SNAT
+```
+
+
+
+## Speedtest Tracker
+
+### Generate openSSL `APP_KEY`
 
 ```bash
 echo "base64:$(openssl rand -base64 32)"
